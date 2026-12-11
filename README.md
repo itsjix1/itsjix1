@@ -1,0 +1,20 @@
+# Hi, I'm Taha
+
+I build bilingual Arabic/English web and mobile apps, with right-to-left layouts done properly.
+
+## Featured projects
+
+| Project | What it is | Stack | Links |
+| --- | --- | --- | --- |
+| **Azeema** | Marketplace for event and gathering services in Iraq, with location search | Next.js, TypeScript, Supabase, PostGIS | [Live site](https://azeema-azure.vercel.app) · [Repo](https://github.com/itsjix1/azeema) |
+| **Dawri** | Preventive maintenance for homes and cars: schedules, reminders and technician booking | Expo, React Native, TypeScript, Supabase | [APK](https://github.com/itsjix1/dawri/releases/tag/v1.0.0) · [Repo](https://github.com/itsjix1/dawri) |
+| **ClassPulse** | Offline-first attendance and classroom notes for teachers | Next.js, TypeScript, Supabase | [Live site](https://classpulse-pi-ivory.vercel.app) · [Repo](https://github.com/itsjix1/classpulse) |
+| **PurrPal** | Local-first cat-care app: daily check-ins, health logs and routines | Expo, React Native, TypeScript, Supabase | [APK](https://github.com/itsjix1/purrpal/releases/tag/v1.0.0) · [Repo](https://github.com/itsjix1/purrpal) |
+
+## Tech
+
+Next.js · React · React Native · Expo · TypeScript · Supabase · PostgreSQL · Tailwind
+
+## Contact
+
+itsjix11@gmail.com
