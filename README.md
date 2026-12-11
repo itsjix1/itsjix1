@@ -17,4 +17,4 @@ Next.js · React · React Native · Expo · TypeScript · Supabase · PostgreSQL
 
 ## Contact
 
-itsjix11@gmail.com · LinkedIn: https://www.linkedin.com/in/itsjix
+LinkedIn: https://www.linkedin.com/in/itsjix
