@@ -1,4 +1,4 @@
-# Hi, I'm Taha
+# Hi, I'm Taha (Jix)
 
 I build bilingual Arabic/English web and mobile apps, with right-to-left layouts done properly.
 
@@ -17,4 +17,4 @@ Next.js · React · React Native · Expo · TypeScript · Supabase · PostgreSQL
 
 ## Contact
 
-itsjix11@gmail.com
+itsjix11@gmail.com · LinkedIn: https://www.linkedin.com/in/itsjix
