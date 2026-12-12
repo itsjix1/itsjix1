@@ -12,6 +12,7 @@ I build bilingual Arabic/English web and mobile apps, with right-to-left layouts
 | **Dawri** | Preventive maintenance for homes and cars: schedules, reminders and technician booking | Expo, React Native, TypeScript, Supabase | [APK](https://github.com/itsjix1/dawri/releases/tag/v1.0.0) · [Repo](https://github.com/itsjix1/dawri) |
 | **ClassPulse** | Offline-first attendance and classroom notes for teachers | Next.js, TypeScript, Supabase | [Live site](https://classpulse-pi-ivory.vercel.app) · [Repo](https://github.com/itsjix1/classpulse) |
 | **PurrPal** | Local-first cat-care app: daily check-ins, health logs and routines | Expo, React Native, TypeScript, Supabase | [APK](https://github.com/itsjix1/purrpal/releases/tag/v1.0.0) · [Repo](https://github.com/itsjix1/purrpal) |
+| **GlowUp** | Local-first self-care and grooming coach | Flutter, Dart, Supabase | [APK](https://github.com/itsjix1/glowup/releases/tag/v1.0.0) · [Repo](https://github.com/itsjix1/glowup) |
 
 ## Tech
 
