@@ -16,7 +16,7 @@ I build bilingual Arabic/English web and mobile apps, with right-to-left layouts
 
 ## Tech
 
-Next.js · React · React Native · Expo · TypeScript · Supabase · PostgreSQL · Tailwind
+Next.js · React · React Native · Expo · Flutter · Dart · TypeScript · Supabase · PostgreSQL · Tailwind
 
 ## Contact
 
