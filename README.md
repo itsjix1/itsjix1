@@ -2,6 +2,8 @@
 
 I build bilingual Arabic/English web and mobile apps, with right-to-left layouts done properly.
 
+[![Email](https://img.shields.io/badge/Email-jixcontact1%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jixcontact1@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-itsjix-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itsjix)
+
 ## Featured projects
 
 | Project | What it is | Stack | Links |
@@ -17,4 +19,4 @@ Next.js · React · React Native · Expo · TypeScript · Supabase · PostgreSQL
 
 ## Contact
 
-LinkedIn: https://www.linkedin.com/in/itsjix
+Email: jixcontact1@gmail.com · LinkedIn: https://www.linkedin.com/in/itsjix
